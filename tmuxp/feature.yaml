@@ -27,17 +27,17 @@ windows:
       - shell_command:
           - codex-subscription.sh -m gpt-6.1-sol -c 'model_reasoning_effort="high"' '$prepare-to-tels-in-tmux'
 
-  - window_name: "terra-aws"
+  - window_name: "grok"
     start_directory: "${TMUXP_WORKTREE}"
     panes:
       - shell_command:
-          - codex -m gpt-5.6-terra -c 'model_provider="openai"' -c 'model_reasoning_effort="high"'
+          - grok
 
   - window_name: "agy"
     start_directory: "${TMUXP_WORKTREE}"
     panes:
       - shell_command:
-          - agy --model gemini-3.1-pro-high
+          - agy --model gemini-4-carbon-high
 
   - window_name: "console"
     start_directory: "${TMUXP_WORKTREE}"
