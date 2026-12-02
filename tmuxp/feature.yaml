@@ -13,13 +13,13 @@ windows:
     start_directory: "${TMUXP_WORKTREE}"
     panes:
       - shell_command:
-          - claude-subscription.sh --model claude-fable-5-1 --effort high
+          - claude-subscription.sh --model claude-fable-5-2 --effort high
 
   - window_name: "sonnet"
     start_directory: "${TMUXP_WORKTREE}"
     panes:
       - shell_command:
-          - claude-subscription.sh --model claude-sonnet-5 --effort high --permission-mode plan '/prepare_to-tels_in_tmux'
+          - claude-subscription.sh --model claude-sonnet-5-5 --effort high --permission-mode auto '/prepare_to-tels_in_tmux'
 
   - window_name: "sol-sub"
     start_directory: "${TMUXP_WORKTREE}"
