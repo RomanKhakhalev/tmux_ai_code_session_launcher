@@ -207,6 +207,8 @@ else
     git -C "$REPO_ROOT" worktree add "$WORKTREE_PATH" "$NAME"
   else
     git -C "$REPO_ROOT" worktree add "$WORKTREE_PATH" -b "$NAME" "$BASE"
+    # Record the source branch durably; the reflog's "Created from" entry expires.
+    git -C "$REPO_ROOT" config "branch.$NAME.sessionBase" "$BASE"
   fi
 fi
 
